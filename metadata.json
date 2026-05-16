@@ -1,0 +1,8 @@
+{
+  "name": "FitNova AI",
+  "description": "Smart Fitness Trainer with AI recommendations, BMI tracking, and personalized workout plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
